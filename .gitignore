@@ -1,0 +1,6 @@
+.venv*
+build
+dist
+sounds
+config.json
+*.spec
